@@ -27,6 +27,7 @@ import owid from "./adoption/owid.png"
 import oxford from "./adoption/oxford.png"
 import pnnl from "./adoption/pnnl.png"
 import pudl from "./adoption/pudl.png"
+import saascity from "./adoption/saascity.png"
 import tesera from "./adoption/tesera.png"
 import ukds from "./adoption/ukds.png"
 import uop from "./adoption/uop.png"
@@ -67,6 +68,7 @@ export const adoption = {
   oxford,
   pnnl,
   pudl,
+  saascity,
   tesera,
   ukds,
   uop,
