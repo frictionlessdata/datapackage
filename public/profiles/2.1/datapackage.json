@@ -10,8 +10,8 @@
     "$schema": {
       "default": "https://datapackage.org/profiles/1.0/datapackage.json",
       "propertyOrder": 10,
+      "description": "Identifies the profile for this Data Package descriptor. The default is the Data Package 1.0 profile. To use Data Package 2.1, set this property to https://datapackage.org/profiles/2.1/datapackage.json. If this property is omitted and the descriptor contains the legacy profile property, validate according to the Data Package 1.0 Profiles specification.",
       "title": "Profile",
-      "description": "The profile of this descriptor.",
       "type": "string"
     },
     "name": {
